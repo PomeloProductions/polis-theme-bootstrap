@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.2](https://github.com/PomeloProductions/polis-theme-bootstrap/compare/v0.3.1...v0.3.2) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** Consume @polisplatform/react from the npm registry, not github ([19bede6](https://github.com/PomeloProductions/polis-theme-bootstrap/commit/19bede6732c00bfbdd88bac4894e58c1195a108e))
+* **deps:** Consume @polisplatform/react from the npm registry, not github ([0601cd6](https://github.com/PomeloProductions/polis-theme-bootstrap/commit/0601cd649863ffbf93a6aff84fc2f503ecf0299a))
+
 ## [0.3.1](https://github.com/PomeloProductions/polis-theme-bootstrap/compare/v0.3.0...v0.3.1) (2026-11-10)
 
 
